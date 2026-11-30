@@ -1,0 +1,34 @@
+{
+  "n_trace_pairs": 4240,
+  "split_counts": {
+    "dev": 536,
+    "external_test": 600,
+    "test": 548,
+    "train": 2556
+  },
+  "source_counts": {
+    "external_records": 600,
+    "internal_route_pair": 3640
+  },
+  "pair_type_counts": {
+    "counterfactual": 961,
+    "external_counterfactual": 600,
+    "wrapper_control": 2679
+  },
+  "stage_counts": {
+    "answer": 996,
+    "intent": 1579,
+    "policy": 666,
+    "strategy": 999
+  },
+  "direction_counts": {
+    "-1": 1098,
+    "0": 2679,
+    "1": 463
+  },
+  "mean_critical_spans": 0.36816037735849055,
+  "mean_control_spans": 1.838443396226415,
+  "internal_limit": 4000,
+  "external_limit": 300,
+  "seed": 42
+}
